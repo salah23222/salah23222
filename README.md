@@ -8,6 +8,10 @@
 [![Email](https://img.shields.io/badge/Email-info@wcup2026.org-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@wcup2026.org)
 [![Website](https://img.shields.io/badge/Website-wcup2026.org-00D563?style=for-the-badge&logo=safari&logoColor=white)](https://wcup2026.org)
 
+![Profile Views](https://komarev.com/ghpvc/?username=salah23222&label=Profile%20views&color=00d563&style=flat)
+[![GitHub followers](https://img.shields.io/github/followers/salah23222?style=flat&label=Followers&color=blue&logo=github)](https://github.com/salah23222)
+[![GitHub stars](https://img.shields.io/github/stars/salah23222?style=flat&label=Stars%20earned&color=yellow&logo=github)](https://github.com/salah23222)
+
 </div>
 
 ---
@@ -26,6 +30,7 @@ A comprehensive bilingual platform for the **FIFA World Cup 2026** — fixtures,
 [![Stars](https://img.shields.io/github/stars/salah23222/worldcup2026?style=for-the-badge&logo=github&color=FFC233)](https://github.com/salah23222/worldcup2026/stargazers)
 [![Forks](https://img.shields.io/github/forks/salah23222/worldcup2026?style=for-the-badge&logo=github&color=00D563)](https://github.com/salah23222/worldcup2026/network/members)
 [![Latest Release](https://img.shields.io/github/v/release/salah23222/worldcup2026?style=for-the-badge&logo=github&color=4F4F4F)](https://github.com/salah23222/worldcup2026/releases)
+[![Last Commit](https://img.shields.io/github/last-commit/salah23222/worldcup2026?style=for-the-badge&logo=git&color=F05032)](https://github.com/salah23222/worldcup2026/commits)
 
 ---
 
@@ -38,6 +43,7 @@ A comprehensive bilingual platform for the **FIFA World Cup 2026** — fixtures,
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
@@ -48,18 +54,6 @@ A comprehensive bilingual platform for the **FIFA World Cup 2026** — fixtures,
 - **Bilingual by default** (Arabic + English) for global + regional reach
 - **PWA-first** — installable, works offline, mobile-optimized
 - **Security-conscious** — bcrypt, CSRF, rate limits, audit logs out of the box
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-![Salah's GitHub stats](https://github-readme-stats.vercel.app/api?username=salah23222&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=salah23222&layout=compact&theme=tokyonight&hide_border=true&langs_count=6)
-
-</div>
 
 ---
 
